@@ -21,4 +21,7 @@ sudo docker compose run --rm gitlab-runner register \
   --docker-privileged=false \
   --docker-volumes "/cache"
 
+REGISTER_EXIT=$?
 unset GLRT_TOKEN
+
+echo "Runner registration exit code: $REGISTER_EXIT"
