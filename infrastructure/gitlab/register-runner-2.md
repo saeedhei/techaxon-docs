@@ -16,7 +16,6 @@ sudo docker compose run --rm gitlab-runner register \
   --token "$GLRT_TOKEN" \
   --executor "docker" \
   --description "iam-ci-docker" \
-  --tag-list "iam-ci" \
   --docker-image "node:22-bookworm-slim" \
   --docker-privileged=false \
   --docker-volumes "/cache"
